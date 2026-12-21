@@ -11,7 +11,7 @@
   },
   "scripts": {
     "test": "jest --env node --coverage",
-    "deploy": "np --no-tests"
+    "deploy": "np --no-publish"
   },
   "repository": {
     "type": "git",
